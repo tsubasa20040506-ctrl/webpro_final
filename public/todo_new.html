@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>新規登録</title>
+</head>
+<body>
+    <h2>新しいタスクの登録</h2>
+    
+    <form action="/todos" method="POST">
+        <label>タスク名:</label><br>
+        <input type="text" name="title" required><br>
+        
+        <label>内容:</label><br>
+        <input type="text" name="content"><br>
+        
+        <label>期限:</label><br>
+        <input type="date" name="deadline"><br><br>
+        
+        <input type="submit" value="登録">
+    </form>
+    
+    <a href="/todos">一覧に戻る</a>
+</body>
+</html>

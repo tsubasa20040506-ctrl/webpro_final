@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<h2>編集</h2>
+<form action="/books/update/<%= number %>" method="POST">
+    書籍名: <input type="text" name="title" value="<%= data.title %>"><br>
+    著者名: <input type="text" name="author" value="<%= data.author %>"><br>
+    価格: <input type="text" name="price" value="<%= data.price %>"><br>
+    <input type="submit" value="更新">
+</form>

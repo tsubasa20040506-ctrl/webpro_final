@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>会員詳細</title>
+</head>
+<body>
+    <h2>詳細情報</h2>
+    
+    <p><strong>氏名:</strong> <%= data.name %></p>
+    <p><strong>電話:</strong> <%= data.tel %></p>
+    <p><strong>Email:</strong> <%= data.email %></p>
+    
+    <hr>
+    
+    <a href="/members/edit/<%= number %>">編集する</a>
+    
+    <a href="/members/delete/<%= number %>" style="color:red; margin-left: 20px;">削除する</a>
+    
+    <br><br>
+    <a href="/members">一覧へ戻る</a>
+</body>
+</html>

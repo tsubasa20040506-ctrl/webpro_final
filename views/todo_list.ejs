@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <title>ToDo一覧</title>
+</head>
+<body>
+    <h2>タスク一覧</h2>
+    
+    <table border="1">
+        <tr><th>No</th><th>タスク名</th><th>期限</th></tr>
+        
+        <% let number = 0 %>
+        <% for( let row of data ) { %>
+            <tr>
+                <td><%= number %></td>
+                <td><a href="/todos/<%= number %>"><%= row.title %></a></td>
+                <td><%= row.deadline %></td>
+            </tr>
+            <% number += 1 %>
+        <% } %>
+    </table>
+    
+    <br>
+    <a href="/todos/create">＋ 新しいタスクを追加</a>
+
+    <br><br>
+    <a href="/">トップメニューへ戻る</a>
+</body>
+</html>

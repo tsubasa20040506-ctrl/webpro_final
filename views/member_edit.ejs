@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>会員情報の編集</title>
+</head>
+<body>
+    <h2>会員情報の編集</h2>
+    
+    <form action="/members/update/<%= number %>" method="POST">
+        氏名: <input type="text" name="name" value="<%= data.name %>"><br>
+        電話: <input type="text" name="tel" value="<%= data.tel %>"><br>
+        Email: <input type="text" name="email" value="<%= data.email %>"><br><br>
+        
+        <input type="submit" value="更新を保存">
+    </form>
+    
+    <br>
+    <a href="/members">キャンセルして一覧へ</a>
+</body>
+</html>

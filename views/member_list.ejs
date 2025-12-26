@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>会員一覧</title>
+</head>
+<body>
+    <h2>会員一覧</h2>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>氏名</th>
+            <th>電話番号</th>
+        </tr>
+        <% let i = 0; %>
+        <% for(let row of data) { %>
+            <tr>
+                <td><%= i %></td>
+                <td><a href="/members/<%= i %>"><%= row.name %></a></td>
+                <td><%= row.tel %></td>
+            </tr>
+            <% i++; %>
+        <% } %>
+    </table>
+    
+    <br>
+    <a href="/members/create">＋ 新規会員登録</a>
+    <br><br>
+    <a href="/">トップメニューへ戻る</a>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<title>書籍一覧</title>
+<h2>書籍一覧</h2>
+<table border="1">
+<tr><th>ID</th><th>書籍名</th><th>著者</th></tr>
+<% let i = 0; for(let row of data) { %>
+<tr>
+    <td><%= i %></td>
+    <td><a href="/books/<%= i %>"><%= row.title %></a></td>
+    <td><%= row.author %></td>
+</tr>
+<% i++; } %>
+</table>
+<a href="/books/create">新規登録</a>
+<br><a href="/">トップへ戻る</a>

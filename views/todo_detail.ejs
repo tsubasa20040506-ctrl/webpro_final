@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <title>詳細: <%= data.title %></title>
+</head>
+<body>
+    <h2>詳細情報</h2>
+    
+    <table border="1">
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>タスク名</td><td><%= data.title %></td></tr>
+        <tr><td>内容</td><td><%= data.content %></td></tr>
+        <tr><td>期限</td><td><%= data.deadline %></td></tr>
+    </table>
+    
+    <br>
+    <a href="/todos/edit/<%= number %>">編集する</a>
+    
+    <a href="/todos/delete/<%= number %>" style="color:red; margin-left:10px;">削除する</a>
+    
+    <br><br>
+    <a href="/todos">一覧に戻る</a>
+</body>
+</html>
